@@ -4,11 +4,12 @@
   Hi 👋, I'm Nitish  Rajak
 </h1>
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer+(MERN);AI+%26+ML+Enthusiast;Open+to+Opportunities&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer+(MERN);Generative+AI+Engineer;AI+%26+ML+Enthusiast;Open+to+Opportunities&center=true&width=500&height=45">
 </p>
 
----
+
 
 ## 🚀 About Me
 
@@ -53,9 +54,20 @@
 
 ---
 
----
 
 ## 🚀  Projects
+
+### SemanticCache – Intelligent Semantic Caching Engine
+Developed a full-stack semantic caching system that reduces redundant LLM API calls by identifying semantically
+similar queries and reusing previously generated responses.
+
+* Built a semantic caching engine using FastAPI, FAISS, Sentence Transformers, and SQLite to identify semantically
+similar queries and reuse cached LLM responses.
+* Integrated Groq LLM APIs and implemented cache expiration, similarity-based retrieval, and performance
+analytics.
+* Developed a responsive React dashboard to monitor cache hits, misses, response latency, and cache
+performance.
+---
 
 ### 🧠 AI Proctored Online Exam Platform
 
