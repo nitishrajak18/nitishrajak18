@@ -82,13 +82,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=nitishrajak18&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=nitishrajak18&layout=compact&theme=tokyonight" />
-</p>
----
 
 ## 🔥 Streak Stats
 
