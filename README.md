@@ -10,6 +10,28 @@
 </p>
 
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/nitish-rajak-09a6b4292/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="https://my-portfolio-chi-red-ov0rkne1e3.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-50CDA8?style=for-the-badge&logo=vercel&logoColor=black" />
+  </a>
+
+  <a href="mailto:nrajak16@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  
+
+  <a href="https://leetcode.com/u/nitishrajak/" target="_blank">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+---
+
+
 
 ## 🚀 About Me
 
